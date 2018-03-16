@@ -9,6 +9,8 @@ V1
   - POST /questions should allow to directly give a list of tags to create them
 - [ ] Add views feature
   - Check implementation [here](https://meta.stackexchange.com/questions/36728/how-are-the-number-of-views-in-a-question-calculated)
+- [ ] Implement search feature
+  - Improve GET list /questions to be able to give a search param or create a smarter dedicated endpoint for the search
 - [ ] Improve vote feature to be able to like/dislike
   - Currently the vote endpoint is a toggle (like/remove like associated to a answer and a user) but we'd like to be able to like or dislike to increment or decrement the counter.
 - [ ] [UI] When creating a question we should force the user to put at least one tag (to categorize the question)
