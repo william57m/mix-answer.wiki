@@ -1,5 +1,7 @@
 V1
-- [x] Implement basic tables + endpoint (Question, Answer, Vote)
+- [x] Implement question table + endpoint + tests
+- [x] Implement answer table + endpoint + tests
+- [x] Implement vote table + endpoint + tests
 - [x] Implement LDAP authentication
 - [x] Implement session store with Redis
 - [ ] Write missing tests for authentication handlers (`core/api/authentication.py`)
