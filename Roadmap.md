@@ -10,6 +10,7 @@ V1
   - Check implementation [here](https://meta.stackexchange.com/questions/36728/how-are-the-number-of-views-in-a-question-calculated)
 - [ ] Improve vote feature to be able to like/dislike
   - Currently the vote endpoint is a toggle (like/remove like associated to a answer and a user) but we'd like to be able to like or dislike to increment or decrement the counter.
+- [ ] [UI] When creating a question we should force the user to put at least one tag (to categorize the question)
 
 V2
 - [ ] Add register user endpoint (V1 works with LDAP only)
