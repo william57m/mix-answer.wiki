@@ -23,4 +23,4 @@ V2
 - [ ] Allow users to post comment under response
 
 Ideas
-- Add feature to promote question/answer to display it in a special page like "More asked question" (See [here](https://support.coinbase.com/) for example)
+- Add feature to promote question/answer to display it on a dedicated page like "More asked question" (See [here](https://support.coinbase.com/) for example)
