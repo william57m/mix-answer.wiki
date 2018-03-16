@@ -14,6 +14,7 @@ V1
 - [ ] Improve vote feature to be able to like/dislike
   - Currently the vote endpoint is a toggle (like/remove like associated to a answer and a user) but we'd like to be able to like or dislike to increment or decrement the counter.
 - [ ] [UI] When creating a question we should force the user to put at least one tag (to categorize the question)
+- [ ] [UI] Make the design with ability to skin it easily
 
 V2
 - [ ] Add filter/sorter to show hottest topics/questions
