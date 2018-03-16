@@ -16,7 +16,11 @@ V1
 - [ ] [UI] When creating a question we should force the user to put at least one tag (to categorize the question)
 
 V2
+- [ ] Add filter/sorter to show hottest topics/questions
 - [ ] Add register user endpoint (V1 works with LDAP only)
 - [ ] Add ability to validate a response
 - [ ] Badge for users (to distinguish reliable users)
 - [ ] Allow users to post comment under response
+
+Ideas
+- Add feature to promote question/answer to display it in a special page like "More asked question" (See [here](https://support.coinbase.com/) for example)
