@@ -5,7 +5,7 @@ V1
 - [x] Implement LDAP authentication
 - [x] Implement session store with Redis
 - [ ] Write missing tests for authentication handlers (`core/api/authentication.py`)
-- [ ] Implement tags handler
+- [x] Implement tags handler
   - GET list only to be able to search for tags in the UI
 - [ ] Handle tags on question creation
   - POST /questions should allow to directly give a list of tags to create them
