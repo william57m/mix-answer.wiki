@@ -7,7 +7,7 @@ V1
 - [ ] Write missing tests for authentication handlers (`core/api/authentication.py`)
 - [x] Implement tags handler
   - GET list only to be able to search for tags in the UI
-- [ ] Handle tags on question creation
+- [ ] Handle tags on question creation [WIP by [@william57m](https://github.com/william57m/)]
   - POST /questions should allow to directly give a list of tags to create them
   - At least one tag should be required to categorize the question
 - [ ] Add views feature
