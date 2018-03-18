@@ -1,13 +1,13 @@
 V1
-- [x] Implement question table + endpoint + tests ([@william57m](https://github.com/william57m/))
-- [x] Implement answer table + endpoint + tests ([@william57m](https://github.com/william57m/))
-- [x] Implement vote table + endpoint + tests ([@william57m](https://github.com/william57m/))
-- [x] Implement LDAP authentication ([@william57m](https://github.com/william57m/))
-- [x] Implement session store with Redis ([@william57m](https://github.com/william57m/))
+- [x] Implement question table + endpoint + tests
+- [x] Implement answer table + endpoint + tests
+- [x] Implement vote table + endpoint + tests
+- [x] Implement LDAP authentication
+- [x] Implement session store with Redis
 - [ ] Write missing tests for authentication handlers (`core/api/authentication.py`)
-- [x] Implement tags handler ([@william57m](https://github.com/william57m/))
+- [x] Implement tags handler
   - GET list only to be able to search for tags in the UI
-- [x] Handle tags on question creation ([@william57m](https://github.com/william57m/))
+- [x] Handle tags on question creation
   - POST /questions should allow to directly give a list of tags to create them
   - At least one tag should be required to categorize the question
 - [ ] [UI] When creating a question we should force the user to put at least one tag (to categorize the question)
