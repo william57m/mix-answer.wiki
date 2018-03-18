@@ -10,6 +10,7 @@ V1
 - [ ] Handle tags on question creation [WIP by [@william57m](https://github.com/william57m/)]
   - POST /questions should allow to directly give a list of tags to create them
   - At least one tag should be required to categorize the question
+- [ ] [UI] When creating a question we should force the user to put at least one tag (to categorize the question)
 - [ ] Add views feature
   - Check implementation [here](https://meta.stackexchange.com/questions/36728/how-are-the-number-of-views-in-a-question-calculated)
   - Use Redis to store the cache data?
@@ -20,7 +21,6 @@ V1
   - Currently the vote endpoint is a toggle (like/remove like associated to a answer and a user) but we'd like to be able to like or dislike to increment or decrement the counter.
 - [ ] Improve to dict method + handler to be able to only returns asked property
   - For example GET /questions?param=id,title should return a list of question containing id and title only.
-- [ ] [UI] When creating a question we should force the user to put at least one tag (to categorize the question)
 - [ ] [UI] Make the design with ability to skin it easily
 
 V2
