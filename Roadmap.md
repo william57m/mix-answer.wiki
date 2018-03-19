@@ -17,7 +17,7 @@ V1
   - UI to call an endpoint explicitly or trigger that automatically when open a question on the GET /questions/id?
 - [ ] Implement search feature
   - Improve GET list /questions to be able to give a search param or create a smarter dedicated endpoint for the search
-- [ ] Improve vote feature to be able to like/dislike
+- [x] Improve vote feature to be able to vote up or down
   - Currently the vote endpoint is a toggle (like/remove like associated to a answer and a user) but we'd like to be able to like or dislike to increment or decrement the counter.
 - [ ] Improve to dict method + handler to be able to only returns asked property
   - For example GET /questions?param=id,title should return a list of question containing id and title only.
