@@ -13,8 +13,8 @@ V1
 - [ ] [UI] When creating a question we should force the user to put at least one tag (to categorize the question)
 - [ ] Add views feature
   - Check implementation [here](https://meta.stackexchange.com/questions/36728/how-are-the-number-of-views-in-a-question-calculated)
-  - Use Redis to store the cache data?
-  - UI to call an endpoint explicitly or trigger that automatically when open a question on the GET /questions/id?
+  - Use Redis to store the cache data
+  - Increase view counter on GET /questions/id handler
 - [ ] Implement search feature
   - Improve GET list /questions to be able to give a search param or create a smarter dedicated endpoint for the search
 - [x] Improve vote feature to be able to vote up or down
