@@ -19,8 +19,6 @@ V1
   - Improve GET list /questions to be able to give a search param or create a smarter dedicated endpoint for the search
 - [x] Improve vote feature to be able to vote up or down
   - Currently the vote endpoint is a toggle (like/remove like associated to a answer and a user) but we'd like to be able to like or dislike to increment or decrement the counter.
-- [ ] Improve to dict method + handler to be able to only returns asked property
-  - For example GET /questions?param=id,title should return a list of question containing id and title only.
 - [ ] [UI] Make the design with ability to skin it easily
 
 V2
@@ -29,6 +27,8 @@ V2
 - [ ] Add ability to validate a response
 - [ ] Badge for users (to distinguish reliable users)
 - [ ] Allow users to post comment under response
+- [ ] Improve to dict method + handler to be able to only returns asked property
+  - For example GET /questions?param=id,title should return a list of question containing id and title only.
 
 Ideas
 - Add feature to promote question/answer to display it on a dedicated page like "More asked question" (See [here](https://support.coinbase.com/) for example)
