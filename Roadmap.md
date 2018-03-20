@@ -10,7 +10,6 @@ V1
 - [x] Handle tags on question creation
   - POST /questions should allow to directly give a list of tags to create them
   - At least one tag should be required to categorize the question
-- [ ] [UI] When creating a question we should force the user to put at least one tag (to categorize the question)
 - [ ] Add views feature
   - Check implementation [here](https://meta.stackexchange.com/questions/36728/how-are-the-number-of-views-in-a-question-calculated)
   - Use Redis to store the cache data
