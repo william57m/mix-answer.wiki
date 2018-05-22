@@ -25,6 +25,9 @@ V2
 - [ ] Add ability to validate a response
 - [ ] Badge for users (to distinguish reliable users)
 - [ ] Allow users to post comment under response
+- [ ] Add a notification mechanism (simple, by email first)
+  - An email should be send when someone respond, and all people involved in the conversation should receive an email
+  - A user should be able to unsubscribe from a thread
 - [ ] Improve to dict method + handler to be able to only returns asked property
   - For example GET /questions?param=id,title should return a list of question containing id and title only.
 
