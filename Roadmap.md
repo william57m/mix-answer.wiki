@@ -21,7 +21,7 @@ V1
 
 V2
 - [ ] Add filter/sorter to show hottest topics/questions
-- [ ] Add register user endpoint (V1 works with LDAP only)
+- [x] Add register user endpoint (V1 works with LDAP only)
 - [ ] Add ability to validate a response
 - [ ] Badge for users (to distinguish reliable users)
 - [ ] Allow users to post comment under response
